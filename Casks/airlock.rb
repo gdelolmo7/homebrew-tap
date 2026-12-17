@@ -1,6 +1,6 @@
 cask "airlock" do
-  version "1.3.6"
-  sha256 "33ab5a00869aceecc939e3587d53a18afdae76add4db8da47b08944f9dc00a48"
+  version "1.4.0"
+  sha256 "f35e888a851da7c4eb46af00c90dec37c9d0afe57364c8163781943ce7534a27"
 
   url "https://useairlock.app/downloads/Airlock-#{version}.dmg"
   name "Airlock"
